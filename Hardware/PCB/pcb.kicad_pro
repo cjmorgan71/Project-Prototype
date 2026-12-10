@@ -489,7 +489,8 @@
     ],
     "pinned_symbol_libs": [
       "STM32_Symbols",
-      "SN65HVD235DR"
+      "SN65HVD235DR",
+      "C-OBD-II-16M"
     ]
   },
   "meta": {
@@ -666,7 +667,7 @@
         "uuid": "e4d4543b-f7bc-4a6e-b2ca-c57ee1a21793"
       }
     ],
-    "used_designators": "U1-2",
+    "used_designators": "U1-2,J1,R1-2,#PWR1-6,C1-2",
     "variants": []
   },
   "sheets": [

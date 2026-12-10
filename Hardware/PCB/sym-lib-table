@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "STM32_Symbols") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/STM32G474RET6.kicad_sym") (options "") (descr ""))
 	(lib (name "SN65HVD235DR") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/SN65HVD235DR.kicad_sym") (options "") (descr ""))
+	(lib (name "C-OBD-II-16M") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/C-OBD-II-16M.kicad_sym") (options "") (descr ""))
 )
