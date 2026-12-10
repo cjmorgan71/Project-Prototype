@@ -2096,7 +2096,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 238.4552 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -2177,7 +2177,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 225.7552 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -2336,7 +2336,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 213.0552 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -2860,7 +2860,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 187.6552 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3019,7 +3019,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 181.3052 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -3100,7 +3100,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 200.3552 29.21 0)
 			(hide yes)
 			(show_name no)
