@@ -3,4 +3,7 @@
 	(lib (name "STM32_Symbols") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/STM32G474RET6.kicad_sym") (options "") (descr ""))
 	(lib (name "SN65HVD235DR") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/SN65HVD235DR.kicad_sym") (options "") (descr ""))
 	(lib (name "C-OBD-II-16M") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/C-OBD-II-16M.kicad_sym") (options "") (descr ""))
+	(lib (name "BC833M") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/BC833M.kicad_sym") (options "") (descr ""))
+	(lib (name "LD39050PU33R") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/LD39050PU33R.kicad_sym") (options "") (descr ""))
+	(lib (name "LM65625-Q1") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/LM65625-Q1.kicad_sym") (options "") (descr ""))
 )
