@@ -10,7 +10,7 @@ RM := rm -rf
 # All of the sources participating in the build are defined here
 -include sources.mk
 -include Startup/subdir.mk
--include Src/subdir.mk
+-include Core/Src/subdir.mk
 -include objects.mk
 
 ifneq ($(MAKECMDGOALS),clean)
@@ -59,8 +59,8 @@ all: main-build
 main-build: Project_Firmware.elf secondary-outputs
 
 # Tool invocations
-Project_Firmware.elf Project_Firmware.map: $(OBJS) $(USER_OBJS) C:\Users\cjmor\Project-Prototype\Firmware\Project\STM32G474RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Project_Firmware.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\cjmor\Project-Prototype\Firmware\Project\STM32G474RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Project_Firmware.map" -Wl,--gc-sections -static -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Project_Firmware.elf Project_Firmware.map: $(OBJS) $(USER_OBJS) C:\Users\cjmor\Project-Prototype\Firmware\Project\Linker\STM32G474RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "Project_Firmware.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\cjmor\Project-Prototype\Firmware\Project\Linker\STM32G474RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Project_Firmware.map" -Wl,--gc-sections -static -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

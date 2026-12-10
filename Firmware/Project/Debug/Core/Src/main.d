@@ -1,4 +1,4 @@
-Src/main.o: ../Src/main.c \
+Core/Src/main.o: ../Core/Src/main.c \
  C:/Users/cjmor/Project-Prototype/Firmware/Project/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h \
  C:/Users/cjmor/Project-Prototype/Firmware/Project/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g474xx.h \
  C:/Users/cjmor/Project-Prototype/Firmware/Project/Drivers/CMSIS/Include/core_cm4.h \
