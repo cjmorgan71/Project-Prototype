@@ -7,4 +7,5 @@
 	(lib (name "LD39050PU33R") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/LD39050PU33R.kicad_sym") (options "") (descr ""))
 	(lib (name "LM65625-Q1") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/LM65625-Q1.kicad_sym") (options "") (descr ""))
 	(lib (name "GPTS203211B") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/GPTS203211B.kicad_sym") (options "") (descr ""))
+	(lib (name "SLD8S24A") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/SLD8S24A.kicad_sym") (options "") (descr ""))
 )
