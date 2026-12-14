@@ -2947,7 +2947,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "STM32_Custom:SM8S24CA"
 			(at 52.07 114.3 0)
 			(hide yes)
 			(show_name no)
