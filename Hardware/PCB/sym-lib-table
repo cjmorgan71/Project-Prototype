@@ -9,4 +9,6 @@
 	(lib (name "GPTS203211B") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/GPTS203211B.kicad_sym") (options "") (descr ""))
 	(lib (name "SLD8S24A") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/SLD8S24A.kicad_sym") (options "") (descr ""))
 	(lib (name "DM3AT-SF-PEJM5") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/DM3AT-SF-PEJM5.kicad_sym") (options "") (descr ""))
+	(lib (name "FTSH-105-01-X-DV-K-X") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/FTSH-105-01-X-DV-K-X.kicad_sym") (options "") (descr ""))
+	(lib (name "ABM8-24.000MHZ-B2-T") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/ABM8-24.000MHZ-B2-T.kicad_sym") (options "") (descr ""))
 )

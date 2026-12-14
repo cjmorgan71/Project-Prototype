@@ -2498,6 +2498,12 @@
 		(uuid "9d4cb681-3184-401b-a3de-3043149a3adc")
 	)
 	(junction
+		(at 90.17 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acf8b2b8-441e-4404-9dad-604190c6b09c")
+	)
+	(junction
 		(at 36.83 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2633,7 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 109.22) (xy 92.71 109.22)
+			(xy 81.28 109.22) (xy 90.17 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2690,6 +2696,26 @@
 			(type default)
 		)
 		(uuid "7af38128-3bc1-42d9-b1f4-76a170f2259c")
+	)
+	(wire
+		(pts
+			(xy 90.17 119.38) (xy 90.17 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eed03fd-1fc7-4e17-a21e-4915feab9d20")
+	)
+	(wire
+		(pts
+			(xy 90.17 109.22) (xy 92.71 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fd452b3-8ee9-4d81-9753-6dfc7c845c50")
 	)
 	(wire
 		(pts
@@ -2770,6 +2796,16 @@
 			(type default)
 		)
 		(uuid "df022ce9-ce53-45c6-9411-e00e34f296ed")
+	)
+	(wire
+		(pts
+			(xy 90.17 109.22) (xy 90.17 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebe200a4-bd45-4cf4-a958-1460e3399b86")
 	)
 	(wire
 		(pts
@@ -2990,6 +3026,88 @@
 			(project "pcb"
 				(path "/e4d4543b-f7bc-4a6e-b2ca-c57ee1a21793/0e3f8be6-0a35-40e9-96d5-38c28e1eaeec"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 90.17 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "243e2aae-bf2c-4205-84ff-7836d0b77ecd")
+		(property "Reference" "C13"
+			(at 93.98 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 93.98 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 91.1352 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 90.17 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29545c48-7421-490b-8d5e-14e3721747cb")
+		)
+		(pin "2"
+			(uuid "5a9df2bc-ae3a-4e75-ba7e-abe8fdcb563b")
+		)
+		(instances
+			(project "pcb"
+				(path "/e4d4543b-f7bc-4a6e-b2ca-c57ee1a21793/0e3f8be6-0a35-40e9-96d5-38c28e1eaeec"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -3962,6 +4080,84 @@
 			(project "pcb"
 				(path "/e4d4543b-f7bc-4a6e-b2ca-c57ee1a21793/0e3f8be6-0a35-40e9-96d5-38c28e1eaeec"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 90.17 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "96dac8af-1809-4ba2-a613-9d1bb1efdd4a")
+		(property "Reference" "#PWR019"
+			(at 90.17 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "879d7cc1-02a0-41c8-8436-0ff81f17f4d3")
+		)
+		(instances
+			(project "pcb"
+				(path "/e4d4543b-f7bc-4a6e-b2ca-c57ee1a21793/0e3f8be6-0a35-40e9-96d5-38c28e1eaeec"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
