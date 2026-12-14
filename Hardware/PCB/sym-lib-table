@@ -11,4 +11,8 @@
 	(lib (name "DM3AT-SF-PEJM5") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/DM3AT-SF-PEJM5.kicad_sym") (options "") (descr ""))
 	(lib (name "FTSH-105-01-X-DV-K-X") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/FTSH-105-01-X-DV-K-X.kicad_sym") (options "") (descr ""))
 	(lib (name "ABM8-24.000MHZ-B2-T") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/ABM8-24.000MHZ-B2-T.kicad_sym") (options "") (descr ""))
+	(lib (name "ABS07-32.768KHZ-T") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/ABS07-32.768KHZ-T.kicad_sym") (options "") (descr ""))
+	(lib (name "TSW-103-07-G-S") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/TSW-103-07-G-S.kicad_sym") (options "") (descr ""))
+	(lib (name "LTST-C170KGKT") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/LTST-C170KGKT.kicad_sym") (options "") (descr ""))
+	(lib (name "B3U-1000P") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/B3U-1000P.kicad_sym") (options "") (descr ""))
 )
