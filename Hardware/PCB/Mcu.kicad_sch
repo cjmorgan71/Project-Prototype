@@ -4921,6 +4921,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 62.23) (xy 27.94 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a28d712c-28da-4fe6-baec-b5b2075940e9")
+	)
+	(wire
+		(pts
 			(xy 76.2 29.21) (xy 73.66 29.21)
 		)
 		(stroke
@@ -5568,6 +5578,30 @@
 			(justify left bottom)
 		)
 		(uuid "ff206617-7f32-4e98-8e6d-7675d208a66f")
+	)
+	(global_label "~{EnableCAN}"
+		(shape input)
+		(at 25.4 62.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67d30ff3-3fa8-4969-9e6e-001fa9037817")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.3759 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "CANTX"
 		(shape input)

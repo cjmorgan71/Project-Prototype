@@ -1929,16 +1929,6 @@
 		)
 		(uuid "cbd15cb2-6c18-4cb1-92c8-9c032244349d")
 	)
-	(label "~{EnableCAN}"
-		(at 96.52 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ff43afff-4f1b-4bcc-8cc7-57ab49fc2176")
-	)
 	(global_label "CANTX"
 		(shape input)
 		(at 33.02 35.56 180)
@@ -1960,6 +1950,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "~{EnableCAN}"
+		(shape input)
+		(at 96.52 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2a64ec3-0784-447f-838e-30c5fa28c6e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.5441 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
