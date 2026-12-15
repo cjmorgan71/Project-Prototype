@@ -15,4 +15,6 @@
 	(lib (name "TSW-103-07-G-S") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/TSW-103-07-G-S.kicad_sym") (options "") (descr ""))
 	(lib (name "LTST-C170KGKT") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/LTST-C170KGKT.kicad_sym") (options "") (descr ""))
 	(lib (name "B3U-1000P") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/B3U-1000P.kicad_sym") (options "") (descr ""))
+	(lib (name "TYPE-C-31-M-12") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/TYPE-C-31-M-12.kicad_sym") (options "") (descr ""))
+	(lib (name "USBLC6-2SC6") (type "KiCad") (uri "C:/Users/cjmor/Project-Prototype/Hardware/Libraries/Symbols/USBLC6-2SC6.kicad_sym") (options "") (descr ""))
 )

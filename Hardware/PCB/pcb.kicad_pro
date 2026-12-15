@@ -502,7 +502,9 @@
       "ABS07-32.768KHZ-T",
       "TSW-103-07-G-S",
       "LTST-C170KGKT",
-      "B3U-1000P"
+      "B3U-1000P",
+      "TYPE-C-31-M-12",
+      "USBLC6-2SC6"
     ]
   },
   "meta": {
@@ -679,7 +681,7 @@
         "uuid": "e4d4543b-f7bc-4a6e-b2ca-c57ee1a21793"
       }
     ],
-    "used_designators": "J3-4,R4,Y1-2,S1-2,LED1,C14-20,#PWR10,#PWR20-27,FB1,Q1",
+    "used_designators": "J3-5,R4-9,Y1-2,S1-2,LED1,C14-23,#PWR10,#PWR20-36,FB1,Q1,D2,D4,CR1",
     "variants": []
   },
   "sheets": [
